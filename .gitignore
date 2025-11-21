@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Env / Virtual environment
+env/
+venv/
+.venv/
+.conda/
+conda-env/
+
+# Ollama models (untuk berjaga-jaga)
+*.gguf
+*.bin
+*.safetensors
+.ollama/
+models/
+
+# Temporary files
+*.wav
+*.mp3
+uploads/
+responses/
+temp.*
+
